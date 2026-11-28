@@ -1,22 +1,22 @@
 {
-  "date": "28 November 2026",
-  "generated_at": "2026-11-27T20:00:49.079280+00:00",
+  "date": "29 November 2026",
+  "generated_at": "2026-11-28T20:00:23.499186+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Ukrainian President Zelensky has criticized a 'strange' friendship between Donald Trump and Vladimir Putin, expressing frustration with the US for not pushing Russia harder in peace talks.",
+          "text": "Dozens of civilians have been killed in Myanmar due to recent air strikes by the military government, affecting locations including a wedding venue and a school.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "A Kenyan doomsday cult leader, Paul Mackenzie, has been convicted over an additional 123 deaths, weeks after being jailed for the mass murder of children.",
+          "text": "MSF reports that an Israeli strike on a Gaza medical clinic killed two staff members, an incident condemned by the World Health Organization; the Israeli military claims it targeted Hamas terrorists.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Canada's top court has largely upheld Quebec's ban on religious symbols for public servants, a law that faced challenges from groups arguing it violated fundamental rights.",
+          "text": "Argentina's attempt to block oil and gas exploration by a joint UK-Israeli venture near the Falkland Islands was rejected, as the country asserts its sovereignty over the territory.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,19 +26,19 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "A controversial proposal to convert a decommissioned prison in Victoria's north into a boot camp for young offenders has garnered mixed community reactions.",
+          "text": "Bravery awards have been presented to three shooting victims and survivor Ahmed Al Ahmed, recognizing their courageous actions during the Bondi Beach terror attack.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "A 13-year-old boy was killed after being struck by a ute in south-west Sydney, with police charging the 59-year-old driver with dangerous driving causing death.",
+          "text": "Seismologists are investigating why a town in Western Australia has experienced approximately 2,500 earthquakes within a few months, with the cause currently unknown.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news"
+        },
+        {
+          "text": "Jess Wilson and the Coalition achieved a historic election victory in Victoria, ending Labor's 12-year reign and significantly realigning the state's political landscape.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
-        },
-        {
-          "text": "Australia experienced its wettest spring on record for an El Niño year, following frequent rain events over the past two months.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news"
         }
       ]
     },
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Western economies are facing a wave of cyber incidents, with institutions like the UK Department for Work and Pensions and the US Treasury experiencing outages, raising concerns about AI-driven threats.",
-          "source": "FT",
-          "url": "https://www.ft.com"
-        },
-        {
-          "text": "The US dollar is on track for its longest monthly winning streak since 2024, driven by a shift in the artificial intelligence trade and rising interest rates that are boosting demand for safe-haven assets.",
+          "text": "Norway's $2.2 trillion sovereign wealth fund has announced it will vote against Elon Musk's 2025 pay package at Tesla Inc.'s upcoming annual meeting.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "The AI trade is causing significant volatility in markets, with US tech stocks experiencing wild swings and copper surging as investors struggle to price future earnings and navigate the impact of technological revolutions.",
-          "source": "FT",
-          "url": "https://www.ft.com"
+          "text": "Nigeria's central bank aims to launch a repo and overnight index swap market by the first quarter of 2027 to enhance liquidity management and policy transmission.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
+        },
+        {
+          "text": "India's markets regulator is considering a specialized trading platform to regulate the grey market for pre-IPO shares, aiming to bring more transparency and control.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
         }
       ]
     }
