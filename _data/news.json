@@ -1,22 +1,22 @@
 {
-  "date": "29 November 2026",
-  "generated_at": "2026-11-28T20:00:23.499186+00:00",
+  "date": "30 November 2026",
+  "generated_at": "2026-11-29T20:00:23.113191+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Dozens of civilians have been killed in Myanmar due to recent air strikes by the military government, affecting locations including a wedding venue and a school.",
+          "text": "Israeli leadership rivals have reportedly discussed their differences, though no further talks are planned between caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "MSF reports that an Israeli strike on a Gaza medical clinic killed two staff members, an incident condemned by the World Health Organization; the Israeli military claims it targeted Hamas terrorists.",
+          "text": "The murder trial of a former president is set to reopen, bringing back memories of a violent drug war and offering thousands of victims a chance for accountability.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Argentina's attempt to block oil and gas exploration by a joint UK-Israeli venture near the Falkland Islands was rejected, as the country asserts its sovereignty over the territory.",
+          "text": "Switzerland has voted to ease its strict arms export rules, allowing sales to 36 Western countries even if they are at war, a move that opponents argue threatens the country's neutrality.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,19 +26,19 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "Bravery awards have been presented to three shooting victims and survivor Ahmed Al Ahmed, recognizing their courageous actions during the Bondi Beach terror attack.",
+          "text": "The owner of a zinc and lead smelter in South Australia is reportedly seeking billions of dollars in taxpayer funding for expansion and ongoing operations, described by the SA Treasurer as one of the largest handout requests ever.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Seismologists are investigating why a town in Western Australia has experienced approximately 2,500 earthquakes within a few months, with the cause currently unknown.",
+          "text": "Australian employers with 100 or more staff who failed to comply with workplace gender reporting laws have been named. This annual list from the Workplace Gender Equality Agency may be the last in its current format.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Jess Wilson and the Coalition achieved a historic election victory in Victoria, ending Labor's 12-year reign and significantly realigning the state's political landscape.",
-          "source": "SMH",
-          "url": "https://www.smh.com.au"
+          "text": "More women are choosing apartments over houses due to increased concerns about security and safety. Experts suggest this trend reflects a desire for greater personal protection.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news"
         }
       ]
     },
@@ -46,17 +46,17 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Norway's $2.2 trillion sovereign wealth fund has announced it will vote against Elon Musk's 2025 pay package at Tesla Inc.'s upcoming annual meeting.",
+          "text": "Democrats are reportedly planning to target 'grantor retained annuity trusts,' a tax loophole frequently used by US tech billionaires such as Jensen Huang and Elon Musk.",
+          "source": "FT",
+          "url": "https://www.ft.com"
+        },
+        {
+          "text": "Louis Vuitton is reportedly planning a change in its China CEO, less than two years into the role, amidst weakening sales in the luxury market.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "Nigeria's central bank aims to launch a repo and overnight index swap market by the first quarter of 2027 to enhance liquidity management and policy transmission.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
-        },
-        {
-          "text": "India's markets regulator is considering a specialized trading platform to regulate the grey market for pre-IPO shares, aiming to bring more transparency and control.",
+          "text": "Emerging-market bonds have shown unexpected stability amid the volatility of AI stocks, proving resilient despite typical market reactions to tech routs.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         }
