@@ -1,22 +1,22 @@
 {
-  "date": "30 November 2026",
-  "generated_at": "2026-11-29T20:00:23.113191+00:00",
+  "date": "1 December 2026",
+  "generated_at": "2026-11-30T20:00:27.965036+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Israeli leadership rivals have reportedly discussed their differences, though no further talks are planned between caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot.",
+          "text": "Spain's right-wing People's Party is seeking to form a coalition government after its election victory, with its leader Alberto Núñez Feijóo potentially working with the anti-immigration Vox party to secure a majority.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "The murder trial of a former president is set to reopen, bringing back memories of a violent drug war and offering thousands of victims a chance for accountability.",
+          "text": "Lebanon has arrested Bassam al-Hassan, a Syrian ex-general wanted in connection with chemical weapons attacks, who previously oversaw Syria's chemical weapons program.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Switzerland has voted to ease its strict arms export rules, allowing sales to 36 Western countries even if they are at war, a move that opponents argue threatens the country's neutrality.",
+          "text": "Former French President Nicolas Sarkozy has had his appeal rejected in a case concerning alleged attempts to secure money from Libya for an election campaign.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,17 +26,17 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "The owner of a zinc and lead smelter in South Australia is reportedly seeking billions of dollars in taxpayer funding for expansion and ongoing operations, described by the SA Treasurer as one of the largest handout requests ever.",
+          "text": "Almost all seats in Victoria's upper house are projected to be claimed by major parties, indicating a significant setback for minor parties in the state election.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Australian employers with 100 or more staff who failed to comply with workplace gender reporting laws have been named. This annual list from the Workplace Gender Equality Agency may be the last in its current format.",
+          "text": "Western Sydney is becoming a target for major tech companies for data centre developments, with a large proposal suggesting a trend towards more such projects in the region.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "More women are choosing apartments over houses due to increased concerns about security and safety. Experts suggest this trend reflects a desire for greater personal protection.",
+          "text": "A growing number of church and community volunteers are stepping up to provide food support, as a report highlights the increasing need for such assistance even among the middle class.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         }
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Democrats are reportedly planning to target 'grantor retained annuity trusts,' a tax loophole frequently used by US tech billionaires such as Jensen Huang and Elon Musk.",
+          "text": "Anthropic has delayed its next AI model by at least six weeks due to increasing concerns over AI safety, while Nvidia is implementing new measures to comply with US export controls and improve its standing in Washington.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "Louis Vuitton is reportedly planning a change in its China CEO, less than two years into the role, amidst weakening sales in the luxury market.",
+          "text": "US tech stocks are experiencing a rebound, with a rally in technology shares gaining momentum and strong Thanksgiving weekend spending boosting investor sentiment.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "Emerging-market bonds have shown unexpected stability amid the volatility of AI stocks, proving resilient despite typical market reactions to tech routs.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
+          "text": "The stability of the AI trade is under scrutiny, with copper markets showing volatility as they become a proxy bet for the technological revolution, and concerns rising about the potential for a market correction.",
+          "source": "The Economist",
+          "url": "https://www.economist.com/finance-and-economics"
         }
       ]
     }
