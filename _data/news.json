@@ -1,22 +1,22 @@
 {
-  "date": "1 December 2026",
-  "generated_at": "2026-11-30T20:00:27.965036+00:00",
+  "date": "2 December 2026",
+  "generated_at": "2026-12-01T20:00:24.352032+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Spain's right-wing People's Party is seeking to form a coalition government after its election victory, with its leader Alberto Núñez Feijóo potentially working with the anti-immigration Vox party to secure a majority.",
+          "text": "Israeli extremists have set fire to West Bank churches, causing damage to two, with attackers leaving \"holy war\" graffiti. The US envoy has condemned these \"disgusting acts.\"",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Lebanon has arrested Bassam al-Hassan, a Syrian ex-general wanted in connection with chemical weapons attacks, who previously oversaw Syria's chemical weapons program.",
+          "text": "China's Xi Jinping has pledged \"firm support\" to Kim Jong Un on the first day of the North Korean leader's state visit, marking their second meeting this year.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Former French President Nicolas Sarkozy has had his appeal rejected in a case concerning alleged attempts to secure money from Libya for an election campaign.",
+          "text": "More than 220 migrants have died after their boat capsized off Mauritania, adding to a series of tragedies on the migration route to Spain's Canary Islands.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,19 +26,19 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "Almost all seats in Victoria's upper house are projected to be claimed by major parties, indicating a significant setback for minor parties in the state election.",
+          "text": "Queensland has enacted new legislation that reclassifies offenders serving life sentences as 'restricted prisoners,' aiming to keep murderers incarcerated for longer periods.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Western Sydney is becoming a target for major tech companies for data centre developments, with a large proposal suggesting a trend towards more such projects in the region.",
+          "text": "A former greyhound racing veterinarian has testified before a parliamentary inquiry that serious welfare issues became routine in the care of greyhounds, as ex-workers also appeared to discuss the industry's future.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "A growing number of church and community volunteers are stepping up to provide food support, as a report highlights the increasing need for such assistance even among the middle class.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news"
+          "text": "Parts of Sydney are expected to experience temperatures reaching 40 degrees Celsius today as a prolonged heatwave commences.",
+          "source": "SMH",
+          "url": "https://www.smh.com.au"
         }
       ]
     },
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Anthropic has delayed its next AI model by at least six weeks due to increasing concerns over AI safety, while Nvidia is implementing new measures to comply with US export controls and improve its standing in Washington.",
-          "source": "FT",
-          "url": "https://www.ft.com"
-        },
-        {
-          "text": "US tech stocks are experiencing a rebound, with a rally in technology shares gaining momentum and strong Thanksgiving weekend spending boosting investor sentiment.",
+          "text": "US stocks continued their rally for a third day, primarily driven by a resurgence in the artificial intelligence trade, particularly with strong performance from Nvidia and other semiconductor companies.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "The stability of the AI trade is under scrutiny, with copper markets showing volatility as they become a proxy bet for the technological revolution, and concerns rising about the potential for a market correction.",
-          "source": "The Economist",
-          "url": "https://www.economist.com/finance-and-economics"
+          "text": "Former Brazilian Economy Minister Paulo Guedes is under investigation by federal police in connection with an alleged cryptocurrency fraud scheme.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
+        },
+        {
+          "text": "Mexico's remittances from abroad reached a two-year high of over $6 billion in October, largely boosted by a weakening peso.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
         }
       ]
     }
