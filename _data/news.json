@@ -1,22 +1,22 @@
 {
-  "date": "3 December 2026",
-  "generated_at": "2026-12-02T20:00:23.006126+00:00",
+  "date": "4 December 2026",
+  "generated_at": "2026-12-03T20:00:39.026728+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "US Secretary of State Marco Rubio warned at a Nato summit in Brussels that the war in Ukraine risks spreading into other countries.",
+          "text": "A wave of deadly Russian drone and missile attacks struck a shopping centre and caused widespread chaos in Kyiv, overwhelming local air defences.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Ukrainian officials reported that Russian drone and air strikes killed 14 people across Kyiv and Kharkiv, damaging the German embassy.",
+          "text": "Syrian officials reported that a naval chief was killed during a military exercise following claims by Yemen's Houthi movement of an attack on Saudi bases.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "South African police are investigating a funeral parlour fraud after discovering 122 bodies at a facility in Cape Town.",
+          "text": "Major technology companies have issued an urgent call for advanced encryption upgrades following a security warning from the US National Security Agency regarding artificial intelligence threats.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,17 +26,17 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "The United States is planning to expand its military presence in Australia by building a fuel depot and infrastructure at Cairns Airport in north Queensland.",
+          "text": "A state coroner has called for changes to Commonwealth legislation, stating that police are currently missing out on crucial evidence in the majority of vehicle crash investigations.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Tony Abbott suggested during a speech in the US that unpatriotic teachers should be sacked and proposed bringing back the loyal toast at civic events.",
-          "source": "SMH",
-          "url": "https://www.smh.com.au"
+          "text": "Researchers have warned that an approved plan to resume salt mining operations near Adelaide mangroves, where a previous leak caused widespread die-back, is not chemically feasible in its current form.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "New South Wales is bracing for severe heatwave conditions in the first week of summer, with Sydney forecast to reach 35 degrees.",
+          "text": "New research reveals that nearly one in three Australians face technology-facilitated abuse at work, though only a small minority report the incidents despite lasting impacts on their careers.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
         }
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Nvidia executives faced scrutiny on Capitol Hill regarding questions about Chinese espionage concerns and business dealings involving alleged spies. Lawmakers demanded further details from the chip manufacturer following Washington hearings.",
+          "text": "Financial regulators are urging major banks to accelerate their cyber security overhauls and adopt advanced encryption technologies before rapid advancements in artificial intelligence undermine existing systems.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "Wall Street traders rotated out of chipmakers and into a broader category of stocks on bets that a strong economy will continue to power corporate earnings. Meanwhile, hedge funds are increasingly acting as shadow dealers by buying record amounts of government bonds.",
+          "text": "Wall Street experienced heightened volatility as a major sell-off in cryptocurrencies and fluctuations in technology shares impacted broader market indices like the S&P 500.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "Google's former top scientist has raised $1.2 billion for a new artificial intelligence start-up named Discovery Loop. Investors are closely watching the venture as the technology sector navigates shifting market conditions.",
-          "source": "FT",
-          "url": "https://www.ft.com"
+          "text": "Kalshi Inc. has delayed the launch of its new market for futures tied to United States inflation to onboard more institutional investors ahead of the rollout.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
         }
       ]
     }
