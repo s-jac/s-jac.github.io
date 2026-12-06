@@ -1,22 +1,22 @@
 {
-  "date": "6 December 2026",
-  "generated_at": "2026-12-05T20:00:21.140555+00:00",
+  "date": "7 December 2026",
+  "generated_at": "2026-12-06T20:00:23.742975+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "A tragic highway tunnel fire in a southern province of China has resulted in the deaths of 26 people, according to state media reports.",
+          "text": "The Israel Defense Forces confirmed that Nafez Sabih, the head of Hamas's military wing, was killed in an overnight strike in Gaza.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "At least eight people, including three foreigners, were killed during a militant attack on a mining project in the Balochistan region of Pakistan.",
+          "text": "Adama Barrow narrowly won a third term as president of Gambia following a tight election against his main rival, Ousainu Darboe.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Hezbollah announced it is launching a new political movement to defend its existence amid rising political tensions and protests in Lebanon.",
+          "text": "Authorities in Iran announced a new programme that will allow women to obtain motorcycle licences, provided they adhere to mandatory hijab rules.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,17 +26,17 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "Political parties across Australia are examining the lessons from a historic Victorian election that resulted in a Liberal landslide and Labor wipe-out.",
+          "text": "A person has been tested for Ebola in New South Wales after arriving from the Democratic Republic of Congo, which is currently experiencing an outbreak.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "New economic modelling shows that Victoria's Treaty could generate $2.3 billion in economic value over a decade.",
+          "text": "Police are searching for up to six offenders following a double stabbing in a Melbourne car park that left one man in a critical condition.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Greens party leader David Shoebridge says incumbency will hurt federal Labor MPs who have overseen difficult economic times following a barnstorming result in Victoria.",
+          "text": "Parts of South Australia experienced extreme heat over the weekend with temperatures soaring above 45 degrees, keeping firefighters on high alert.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
         }
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Nvidia has reported material weaknesses in its financial reporting controls and delayed its quarterly report as an internal probe widens. The development has drawn intense scrutiny to the chip giant's financial administration.",
-          "source": "FT",
-          "url": "https://www.ft.com"
-        },
-        {
-          "text": "Old Bitcoin wallets recently moved $1.2 billion in cryptocurrency, sparking fresh concerns over digital asset security. This unexpected movement rattled markets that were already navigating emerging technological risks.",
+          "text": "Wall Street is moving toward a 23-hour trading schedule, five days a week, as exchanges and brokerages adapt to round-the-clock market demands.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "Iraq is publicly questioning the value of remaining in OPEC following the United Arab Emirates' exit. This internal friction raises fresh questions about the cartel's future cohesion and market influence.",
-          "source": "The Economist",
-          "url": "https://www.economist.com/finance-and-economics"
+          "text": "The US dollar has experienced a sharp turnaround driven by the artificial intelligence boom and a shift in expectations surrounding Federal Reserve interest rates.",
+          "source": "FT",
+          "url": "https://www.ft.com"
+        },
+        {
+          "text": "Slovenian voters rejected a government plan aimed at easing the tax and social contribution burden on the country's most affluent citizens.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
         }
       ]
     }
