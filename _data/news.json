@@ -1,22 +1,22 @@
 {
-  "date": "7 December 2026",
-  "generated_at": "2026-12-06T20:00:23.742975+00:00",
+  "date": "8 December 2026",
+  "generated_at": "2026-12-07T20:00:35.393237+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "The Israel Defense Forces confirmed that Nafez Sabih, the head of Hamas's military wing, was killed in an overnight strike in Gaza.",
+          "text": "Israeli politician Gadi Eisenkot is in negotiations to form a new coalition government in an upcoming confidence vote that could unseat Prime Minister Benjamin Netanyahu.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Adama Barrow narrowly won a third term as president of Gambia following a tight election against his main rival, Ousainu Darboe.",
+          "text": "New stained-glass windows have been unveiled at Paris's Notre-Dame Cathedral to replace 19th-century designs, following the devastating 2019 fire.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Authorities in Iran announced a new programme that will allow women to obtain motorcycle licences, provided they adhere to mandatory hijab rules.",
+          "text": "Authorities have resumed the search for Malaysia Airlines flight MH370, which disappeared 12 years ago in one of aviation's most enduring mysteries.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,19 +26,19 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "A person has been tested for Ebola in New South Wales after arriving from the Democratic Republic of Congo, which is currently experiencing an outbreak.",
+          "text": "A man who recently returned to New South Wales from the Democratic Republic of the Congo has tested negative for Ebola, though he has been diagnosed with malaria.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Police are searching for up to six offenders following a double stabbing in a Melbourne car park that left one man in a critical condition.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news"
-        },
-        {
-          "text": "Parts of South Australia experienced extreme heat over the weekend with temperatures soaring above 45 degrees, keeping firefighters on high alert.",
+          "text": "Thousands of residents in south-east Queensland are without power following severe storms that swept across the region.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
+        },
+        {
+          "text": "New mental health response teams are replacing police in crisis callouts across parts of Greater Sydney, the Central Coast, the Hunter, and the Illawarra.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news"
         }
       ]
     },
@@ -46,17 +46,17 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Wall Street is moving toward a 23-hour trading schedule, five days a week, as exchanges and brokerages adapt to round-the-clock market demands.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
-        },
-        {
-          "text": "The US dollar has experienced a sharp turnaround driven by the artificial intelligence boom and a shift in expectations surrounding Federal Reserve interest rates.",
+          "text": "Nvidia shares fell 5% following a delay to their quarterly report, placing fresh pressure on United States tech stocks and the wider artificial-intelligence trade.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "Slovenian voters rejected a government plan aimed at easing the tax and social contribution burden on the country's most affluent citizens.",
+          "text": "The Brazilian government proposed tighter limits on spending growth alongside higher taxes on banks and big technology companies as part of a new fiscal package.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
+        },
+        {
+          "text": "Florida's public pension fund reduced its global stock holdings by 2% due to growing concerns that its investment portfolio was overly concentrated in artificial intelligence companies.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         }
