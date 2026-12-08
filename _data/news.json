@@ -1,22 +1,22 @@
 {
-  "date": "8 December 2026",
-  "generated_at": "2026-12-07T20:00:35.393237+00:00",
+  "date": "9 December 2026",
+  "generated_at": "2026-12-08T20:00:44.958861+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Israeli politician Gadi Eisenkot is in negotiations to form a new coalition government in an upcoming confidence vote that could unseat Prime Minister Benjamin Netanyahu.",
+          "text": "Microsoft president Brad Smith has warned that the world is on borrowed time regarding AI safety and should act before a catastrophic event occurs.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "New stained-glass windows have been unveiled at Paris's Notre-Dame Cathedral to replace 19th-century designs, following the devastating 2019 fire.",
+          "text": "Germany's chancellor has warned of a profound turning point after the far-right AfD took power in a German state for the first time since World War Two.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Authorities have resumed the search for Malaysia Airlines flight MH370, which disappeared 12 years ago in one of aviation's most enduring mysteries.",
+          "text": "Estonia's defence minister has questioned whether NATO will be adequately prepared to fend off a potential Russian attack by the year 2030.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,19 +26,19 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "A man who recently returned to New South Wales from the Democratic Republic of the Congo has tested negative for Ebola, though he has been diagnosed with malaria.",
+          "text": "Many Australians are left in the dark regarding online Woolworths orders following a recent cybersecurity incident affecting purchases and deliveries.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Thousands of residents in south-east Queensland are without power following severe storms that swept across the region.",
+          "text": "Melbourne Lord Mayor Nick Reece triggered a fresh debate about the national day after calling for Australia Day to be moved during a council meeting.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
         },
         {
-          "text": "New mental health response teams are replacing police in crisis callouts across parts of Greater Sydney, the Central Coast, the Hunter, and the Illawarra.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news"
+          "text": "New polling indicates that Labor support has hit a post-election low, while Premier David Crisafulli and the LNP remain the favourites despite suffering their first major hit.",
+          "source": "SMH",
+          "url": "https://www.smh.com.au"
         }
       ]
     },
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Nvidia shares fell 5% following a delay to their quarterly report, placing fresh pressure on United States tech stocks and the wider artificial-intelligence trade.",
+          "text": "Analyst David Rosenberg predicts that the yield on the 10-year US Treasury will fall to 4% by the end of 2027 as the economy weakens and the Federal Reserve is forced to cut interest rates.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
+        },
+        {
+          "text": "A US indictment has linked a Chinese businessman's alleged smuggling of advanced Nvidia chips to a Super Micro executive, violating strict US export regulations.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "The Brazilian government proposed tighter limits on spending growth alongside higher taxes on banks and big technology companies as part of a new fiscal package.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
-        },
-        {
-          "text": "Florida's public pension fund reduced its global stock holdings by 2% due to growing concerns that its investment portfolio was overly concentrated in artificial intelligence companies.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
+          "text": "US regulators have kept Citigroup under consent orders in recent weeks, dealing a setback to the bank's turnaround efforts as it was deemed to have not done enough to lift punitive measures.",
+          "source": "FT",
+          "url": "https://www.ft.com"
         }
       ]
     }
