@@ -1,22 +1,22 @@
 {
-  "date": "9 December 2026",
-  "generated_at": "2026-12-08T20:00:44.958861+00:00",
+  "date": "10 December 2026",
+  "generated_at": "2026-12-09T20:00:39.623174+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Microsoft president Brad Smith has warned that the world is on borrowed time regarding AI safety and should act before a catastrophic event occurs.",
+          "text": "A Houthi projectile struck a Riyadh skyscraper, injuring at least 13 people following threats from Yemen's Iran-backed rebels to target the Saudi capital.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Germany's chancellor has warned of a profound turning point after the far-right AfD took power in a German state for the first time since World War Two.",
+          "text": "Iranian authorities announced a public shutdown due to a severe flu outbreak and gas shortages, with leaders blaming US attacks on energy infrastructure.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Estonia's defence minister has questioned whether NATO will be adequately prepared to fend off a potential Russian attack by the year 2030.",
+          "text": "Opposition leader Israel's Eisenkot expanded his coalition ahead of an upcoming confidence vote to succeed Prime Minister Benjamin Netanyahu.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,17 +26,17 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "Many Australians are left in the dark regarding online Woolworths orders following a recent cybersecurity incident affecting purchases and deliveries.",
+          "text": "The federal government has scrapped proposed changes that would have required some private midwives to meet higher professional standards for homebirth insurance, following significant backlash. The decision ensures continuity for current home birth practices.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Melbourne Lord Mayor Nick Reece triggered a fresh debate about the national day after calling for Australia Day to be moved during a council meeting.",
-          "source": "SMH",
-          "url": "https://www.smh.com.au"
+          "text": "New social cohesion programs are ramping up in New South Wales schools to tackle racism and discrimination as local communities face ongoing strains. Classrooms are introducing these initiatives early to foster inclusivity among younger students.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "New polling indicates that Labor support has hit a post-election low, while Premier David Crisafulli and the LNP remain the favourites despite suffering their first major hit.",
+          "text": "TikTok has become the first digital platform to be penalized under Australia's newly enacted social media laws. The platform received a fine following regulatory enforcement.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
         }
@@ -46,17 +46,17 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Analyst David Rosenberg predicts that the yield on the 10-year US Treasury will fall to 4% by the end of 2027 as the economy weakens and the Federal Reserve is forced to cut interest rates.",
+          "text": "The Federal Reserve raised interest rates and signaled further increases ahead to combat inflation, defying calls from the White House to slash borrowing costs. Stocks fell and the dollar climbed following the announcement.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "A US indictment has linked a Chinese businessman's alleged smuggling of advanced Nvidia chips to a Super Micro executive, violating strict US export regulations.",
+          "text": "US existing home sales dropped to a 16-year low as high borrowing costs continued to strain the housing market. The annual pace of transactions involving previously built properties reached its lowest level since 2010.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "US regulators have kept Citigroup under consent orders in recent weeks, dealing a setback to the bank's turnaround efforts as it was deemed to have not done enough to lift punitive measures.",
+          "text": "Apollo chief Marc Rowan warned that Silicon Valley's heavy reliance on Nvidia for both computing power and capital could undermine the artificial intelligence investment boom. The remarks highlight potential vulnerabilities in the tech sector's financial dependencies.",
           "source": "FT",
           "url": "https://www.ft.com"
         }
