@@ -1,22 +1,22 @@
 {
-  "date": "10 December 2026",
-  "generated_at": "2026-12-09T20:00:39.623174+00:00",
+  "date": "11 December 2026",
+  "generated_at": "2026-12-10T20:00:47.783960+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "A Houthi projectile struck a Riyadh skyscraper, injuring at least 13 people following threats from Yemen's Iran-backed rebels to target the Saudi capital.",
+          "text": "A Ukrainian strike on the Russian city of Taganrog has killed 14 people, with authorities reporting nine others still missing.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Iranian authorities announced a public shutdown due to a severe flu outbreak and gas shortages, with leaders blaming US attacks on energy infrastructure.",
+          "text": "FBI Director Kash Patel made an unannounced visit to Russia, an excursion confirmed by the U.S. Attorney General following rumors sparked by a spotted aircraft.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Opposition leader Israel's Eisenkot expanded his coalition ahead of an upcoming confidence vote to succeed Prime Minister Benjamin Netanyahu.",
+          "text": "Russian President Vladimir Putin stated during his annual phone-in that the conquest of eastern Ukraine is inevitable and vowed to continue the war until victory.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,17 +26,17 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "The federal government has scrapped proposed changes that would have required some private midwives to meet higher professional standards for homebirth insurance, following significant backlash. The decision ensures continuity for current home birth practices.",
+          "text": "An independent review has found that the Upper Murrumbidgee River is in an abysmal state, warning the major waterway faces a gradual death without government intervention.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "New social cohesion programs are ramping up in New South Wales schools to tackle racism and discrimination as local communities face ongoing strains. Classrooms are introducing these initiatives early to foster inclusivity among younger students.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news"
+          "text": "Police are investigating after a man was found with fatal injuries in a Melbourne carpark.",
+          "source": "SMH",
+          "url": "https://www.smh.com.au"
         },
         {
-          "text": "TikTok has become the first digital platform to be penalized under Australia's newly enacted social media laws. The platform received a fine following regulatory enforcement.",
+          "text": "Comedian Urzila Carlson has revealed a recent cancer diagnosis in a post on Instagram.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
         }
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "The Federal Reserve raised interest rates and signaled further increases ahead to combat inflation, defying calls from the White House to slash borrowing costs. Stocks fell and the dollar climbed following the announcement.",
+          "text": "Stock markets fell and the US dollar surged after the Federal Reserve signaled further interest rate increases following data confirming stubbornly high inflation. The persistent cost pressures have bolstered market expectations for tighter monetary policy.",
+          "source": "FT",
+          "url": "https://www.ft.com"
+        },
+        {
+          "text": "US stocks declined as jitters over artificial intelligence resurfaced alongside inflation reports that reinforced expectations of additional rate hikes. Large US bank stocks also headed toward a bear market due to tightening financial conditions.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "US existing home sales dropped to a 16-year low as high borrowing costs continued to strain the housing market. The annual pace of transactions involving previously built properties reached its lowest level since 2010.",
-          "source": "FT",
-          "url": "https://www.ft.com"
-        },
-        {
-          "text": "Apollo chief Marc Rowan warned that Silicon Valley's heavy reliance on Nvidia for both computing power and capital could undermine the artificial intelligence investment boom. The remarks highlight potential vulnerabilities in the tech sector's financial dependencies.",
-          "source": "FT",
-          "url": "https://www.ft.com"
+          "text": "Abu Dhabi showcased its financial ambitions at its annual gathering, aiming to cement its status as a major global capital for investment and finance despite ongoing regional conflicts. Meanwhile, internal tensions continue to surface as member nations question the future and value of OPEC.",
+          "source": "The Economist",
+          "url": "https://www.economist.com/finance-and-economics"
         }
       ]
     }
