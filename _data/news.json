@@ -1,22 +1,22 @@
 {
-  "date": "12 December 2026",
-  "generated_at": "2026-12-11T20:00:22.750776+00:00",
+  "date": "13 December 2026",
+  "generated_at": "2026-12-12T20:00:22.536754+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Ukrainian President Volodymyr Zelensky condemned a Russian strike on a bus that killed at least 25 people. This comes as Donald Trump and Vladimir Putin reportedly discussed a potential Christmas ceasefire.",
+          "text": "A massive explosion at an explosives factory in Barič, Serbia, has killed 11 people and injured over 1,700, prompting three days of national mourning.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "The Maldives declared a state of national disaster as Cyclone Kaani lashed the islands following heavy flooding in Sri Lanka. Relief and emergency response efforts are currently underway.",
+          "text": "Belgium's Prime Minister Bart De Wever has resigned following months of unsuccessful negotiations over the country's national budget.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Bangladesh accused India of stalling negotiations as a crucial water-sharing treaty between the two nations is set to expire without a renewed deal in sight.",
+          "text": "One person was killed in a targeted attack at a Milwaukee mosque by a suspect wearing body armour adorned with a swastika.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,17 +26,17 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "The New South Wales independent regulator has suspended a Wollongong early learning centre for three months, citing serious safety concerns for children.",
+          "text": "Vadym Dellidis, the brother of 10-year-old Bondi terror attack victim Matilda, has reflected on an extremely difficult year as he continues to cope with the tragedy.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "First Nations leaders are demanding urgent action following an inquiry into racism, as organisers confirm upcoming rally plans in Perth.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news"
+          "text": "Homicide squad detectives have arrested and charged a 34-year-old man with murder after a Melbourne father was found dead in a car park.",
+          "source": "SMH",
+          "url": "https://www.smh.com.au"
         },
         {
-          "text": "Victorian political dynamics shifted as the Coalition secured support in traditional Labor multicultural strongholds during recent elections.",
+          "text": "Woolworths has been forced to use manual workarounds and Google Sheets as it works to restore its supply chain and website following a major cyberattack.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
         }
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Brent crude fell as much as 7% to a four-month low following geopolitical shifts in Israel and a US House resolution to restrict military involvement.",
+          "text": "Plunging US bank stocks have raised concerns across the financial system, serving as a worrying sign for broader market health and economic conditions.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
+        },
+        {
+          "text": "A new research-fraud scandal has shaken the economics profession, suggesting that researchers may sometimes be overly reliant on natural experiments.",
+          "source": "The Economist",
+          "url": "https://www.economist.com/finance-and-economics"
+        },
+        {
+          "text": "Italian Prime Minister Giorgia Meloni has opposed the extension of the European Union's carbon trading system, scuppering the proposed climate policy.",
           "source": "FT",
           "url": "https://www.ft.com"
-        },
-        {
-          "text": "Nissan Americas announced a $1.4 billion investment to upgrade its manufacturing facilities in Tennessee and Mississippi.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
-        },
-        {
-          "text": "France's 2027 budget path was secured as Marine Le Pen's far-right party dropped its threat to oust Prime Minister Sébastien Lecornu.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
         }
       ]
     }
