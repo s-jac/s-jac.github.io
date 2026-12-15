@@ -1,22 +1,22 @@
 {
-  "date": "15 December 2026",
-  "generated_at": "2026-12-14T20:00:41.249989+00:00",
+  "date": "16 December 2026",
+  "generated_at": "2026-12-15T20:00:31.616076+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Speaking to the G20 by video link, Russian President Vladimir Putin defended the invasion of Ukraine and criticized Western sanctions. Meanwhile, Russia confirmed upcoming temporary ceasefires for the holidays.",
+          "text": "Russia and Ukraine have begun the largest prisoner exchange of the war following agreement reached during talks in Abu Dhabi. The first part of the swap took place in Belarus on Tuesday.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "A strong earthquake in China's Gansu province has killed at least 61 people and collapsed numerous buildings. Rescue workers are actively searching for survivors amid freezing weather conditions.",
+          "text": "European ministers have voted to develop a regional space programme enabling the continent to send astronauts into space without the assistance of Nasa or SpaceX.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Israel's new cabinet has approved an official inquiry into the security failures surrounding the October 7, 2023, attack. This marks the first time authorities will formally investigate the events that enabled the Hamas-led assault.",
+          "text": "South Africa's top court has struck down a rape law in a landmark ruling on consent, closing a legal loophole that previously denied justice to some survivors of sexual violence.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,17 +26,17 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "Annual report data shows that every ACT directorate is failing to meet its goal of reducing physical and psychosocial injury in the workplace.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news"
+          "text": "Veteran talkback broadcaster Ray Hadley was hospitalized after losing consciousness behind the wheel and crashing his ute in Paddington. He stated he is lucky to be alive following the incident.",
+          "source": "SMH",
+          "url": "https://www.smh.com.au"
         },
         {
-          "text": "Abuse survivors are facing delays in their pursuit of compensation as lawyers for the Christian Brothers argue the religious order is running out of money after transferring millions in assets.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news"
+          "text": "Intelligence agencies are investigating whether criminal gangs are behind the recent wave of cyberattacks targeting Australia. Authorities are actively pursuing the perpetrators in the ongoing probe.",
+          "source": "SMH",
+          "url": "https://www.smh.com.au"
         },
         {
-          "text": "A new report recommends that the Australian Taxation Office oversee employer repayments under the PALM scheme to better protect workers from modern slavery and exploitation.",
+          "text": "Tens of thousands of New South Wales Year 12 students received their HSC exam results and celebrated their academic achievements. Ceremonies were held in Sydney to honor top course results across city and regional schools.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         }
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Wall Street banks have issued bullish forecasts for 2027, predicting double-digit gains for US stocks as tech sell-offs subside. Meanwhile, market sentiment remains cautious as investors monitor upcoming inflation data and corporate earnings.",
+          "text": "Leading benchmarks for US bank stocks have slid significantly since August as rising borrowing costs and cyber risks threaten economic conditions. Federal Reserve officials have also indicated that further interest rate tightening may be necessary to curb persistently high inflation.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "Soybean futures declined as traders awaited clarity from the G20 summit regarding agricultural trade between the United States and China. Global leaders also addressed ongoing discussions surrounding tariffs and international trade policies.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
+          "text": "State Street is exploring a potential approach for UBS businesses as the Swiss bank weighs options to reduce its exposure to tougher capital rules. Meanwhile, BP has announced a major strategy overhaul to shrink oil output and restore investor confidence.",
+          "source": "FT",
+          "url": "https://www.ft.com"
         },
         {
-          "text": "European financial institutions are facing questions over whether they can achieve continental scale through cross-border consolidation, as current mergers remain largely confined to individual countries. Industry analysts continue to evaluate the structural challenges facing the region's banking sector.",
-          "source": "The Economist",
-          "url": "https://www.economist.com/finance-and-economics"
+          "text": "JPMorgan Chase strategists have lowered their S&P 500 forecast through 2027, citing tightening financial conditions and risks associated with artificial intelligence. Additionally, short-term US Treasuries advanced as a slide in broader equities revived market demand for safe-haven assets.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
         }
       ]
     }
