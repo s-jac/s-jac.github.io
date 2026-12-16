@@ -1,22 +1,22 @@
 {
-  "date": "16 December 2026",
-  "generated_at": "2026-12-15T20:00:31.616076+00:00",
+  "date": "17 December 2026",
+  "generated_at": "2026-12-16T20:00:23.244988+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Russia and Ukraine have begun the largest prisoner exchange of the war following agreement reached during talks in Abu Dhabi. The first part of the swap took place in Belarus on Tuesday.",
+          "text": "Three Nepalese UN peacekeepers were killed in southern Syria when Israeli artillery fire inadvertently hit a UN position in the Golan Heights.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "European ministers have voted to develop a regional space programme enabling the continent to send astronauts into space without the assistance of Nasa or SpaceX.",
+          "text": "US envoys attended a massive prisoner-of-war exchange between Russia and Ukraine in Belarus involving over 2,000 individuals.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "South Africa's top court has struck down a rape law in a landmark ruling on consent, closing a legal loophole that previously denied justice to some survivors of sexual violence.",
+          "text": "Cuba announced the planned release of more than 700 prisoners ahead of Christmas, though opposition media noted only a small number have been freed so far.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,19 +26,19 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "Veteran talkback broadcaster Ray Hadley was hospitalized after losing consciousness behind the wheel and crashing his ute in Paddington. He stated he is lucky to be alive following the incident.",
-          "source": "SMH",
-          "url": "https://www.smh.com.au"
-        },
-        {
-          "text": "Intelligence agencies are investigating whether criminal gangs are behind the recent wave of cyberattacks targeting Australia. Authorities are actively pursuing the perpetrators in the ongoing probe.",
-          "source": "SMH",
-          "url": "https://www.smh.com.au"
-        },
-        {
-          "text": "Tens of thousands of New South Wales Year 12 students received their HSC exam results and celebrated their academic achievements. Ceremonies were held in Sydney to honor top course results across city and regional schools.",
+          "text": "Health authorities are administering mass vaccinations in the Gulf of Carpentaria after a diphtheria outbreak resulted in 16 confirmed cases across Mornington Island and Doomadgee.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
+        },
+        {
+          "text": "Prime Minister Anthony Albanese has called a national cabinet meeting ahead of Christmas as a growing wave of cyber attacks impacts major Australian brands.",
+          "source": "SMH",
+          "url": "https://www.smh.com.au"
+        },
+        {
+          "text": "Organisers are planning a second protest on the Gold Coast demanding tougher penalties for youth crimes following several alleged assaults.",
+          "source": "SMH",
+          "url": "https://www.smh.com.au"
         }
       ]
     },
@@ -46,17 +46,17 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Leading benchmarks for US bank stocks have slid significantly since August as rising borrowing costs and cyber risks threaten economic conditions. Federal Reserve officials have also indicated that further interest rate tightening may be necessary to curb persistently high inflation.",
+          "text": "Iran has intensified attacks on oil tankers around the Strait of Hormuz, creating one of the heaviest weeks of disruption for the global oil trade since the latest conflict began.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "State Street is exploring a potential approach for UBS businesses as the Swiss bank weighs options to reduce its exposure to tougher capital rules. Meanwhile, BP has announced a major strategy overhaul to shrink oil output and restore investor confidence.",
-          "source": "FT",
-          "url": "https://www.ft.com"
+          "text": "Altria Group and Japan Tobacco have submitted a sweetened joint offer worth $36.3 billion to acquire Imperial Brands.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "JPMorgan Chase strategists have lowered their S&P 500 forecast through 2027, citing tightening financial conditions and risks associated with artificial intelligence. Additionally, short-term US Treasuries advanced as a slide in broader equities revived market demand for safe-haven assets.",
+          "text": "AstraZeneca has agreed to acquire US biotech firm Rhythm Pharmaceuticals in an $11.2 billion deal to expand its presence in obesity treatments.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         }
