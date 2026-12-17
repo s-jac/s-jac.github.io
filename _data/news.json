@@ -1,22 +1,22 @@
 {
-  "date": "17 December 2026",
-  "generated_at": "2026-12-16T20:00:23.244988+00:00",
+  "date": "18 December 2026",
+  "generated_at": "2026-12-17T20:00:23.990290+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Three Nepalese UN peacekeepers were killed in southern Syria when Israeli artillery fire inadvertently hit a UN position in the Golan Heights.",
+          "text": "The Philippines Senate impeachment court has convicted Vice-President Sara Duterte of unexplained wealth, resulting in her ouster and a ban from politics.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "US envoys attended a massive prisoner-of-war exchange between Russia and Ukraine in Belarus involving over 2,000 individuals.",
+          "text": "Palestinians and Israeli peace groups have condemned Israel's new government for advancing plans to construct 3,000 new settler homes.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Cuba announced the planned release of more than 700 prisoners ahead of Christmas, though opposition media noted only a small number have been freed so far.",
+          "text": "Ukrainian President Volodymyr Zelensky dismissed Donald Trump's remarks that Kyiv does not want a peace deal as nonsense, stating the comments showed Trump was taking Russia's side.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,17 +26,17 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "Health authorities are administering mass vaccinations in the Gulf of Carpentaria after a diphtheria outbreak resulted in 16 confirmed cases across Mornington Island and Doomadgee.",
+          "text": "Cybercriminals have reused videos from a legitimate fundraising campaign for a teenager with brain cancer to redirect tens of thousands of dollars in donations to a scam page.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Prime Minister Anthony Albanese has called a national cabinet meeting ahead of Christmas as a growing wave of cyber attacks impacts major Australian brands.",
-          "source": "SMH",
-          "url": "https://www.smh.com.au"
+          "text": "A man has died following a three-car collision in Melbourne's inner suburbs, while a pedestrian has died in a separate incident in south-west Victoria.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Organisers are planning a second protest on the Gold Coast demanding tougher penalties for youth crimes following several alleged assaults.",
+          "text": "Arsonists are currently on the run following the firebombing of a residential home in south-west Sydney.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
         }
@@ -46,17 +46,17 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Iran has intensified attacks on oil tankers around the Strait of Hormuz, creating one of the heaviest weeks of disruption for the global oil trade since the latest conflict began.",
+          "text": "US stocks surged as a strong rebound in technology shares and renewed optimism around artificial intelligence boosted investor confidence on Wall Street. Nvidia led the market higher, driving a late-year rally.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "Altria Group and Japan Tobacco have submitted a sweetened joint offer worth $36.3 billion to acquire Imperial Brands.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
+          "text": "The European Central Bank raised interest rates by a quarter point to 2.75% and revised up its inflation forecasts. The decision came despite a sharp fall in recent energy prices.",
+          "source": "FT",
+          "url": "https://www.ft.com"
         },
         {
-          "text": "AstraZeneca has agreed to acquire US biotech firm Rhythm Pharmaceuticals in an $11.2 billion deal to expand its presence in obesity treatments.",
+          "text": "Copper prices rebounded from a one-year low as a broader rally in technology stocks and tightening spot supply in China prompted bearish traders to take profit. Meanwhile, gold advanced above $3,700 an ounce as the dollar retreated.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         }
