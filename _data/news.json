@@ -1,22 +1,22 @@
 {
-  "date": "18 December 2026",
-  "generated_at": "2026-12-17T20:00:23.990290+00:00",
+  "date": "19 December 2026",
+  "generated_at": "2026-12-18T20:00:25.294549+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "The Philippines Senate impeachment court has convicted Vice-President Sara Duterte of unexplained wealth, resulting in her ouster and a ban from politics.",
+          "text": "Ukraine launched a strike on a bridge connecting Russia to Crimea, prompting the temporary suspension of train services while the damage is assessed.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Palestinians and Israeli peace groups have condemned Israel's new government for advancing plans to construct 3,000 new settler homes.",
+          "text": "At least 15 migrants died after their dinghy struck rocks off the coast of an Italian island, with dozens rescued and others still missing.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Ukrainian President Volodymyr Zelensky dismissed Donald Trump's remarks that Kyiv does not want a peace deal as nonsense, stating the comments showed Trump was taking Russia's side.",
+          "text": "Twelve of Germany's 16 states have backed a commission to assess whether a constitutional ban on the far-right AfD party is feasible.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,17 +26,17 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "Cybercriminals have reused videos from a legitimate fundraising campaign for a teenager with brain cancer to redirect tens of thousands of dollars in donations to a scam page.",
+          "text": "A baby in regional Victoria was sent home from hospital without a CT scan after falling from a coffee table, later requiring emergency surgery for a brain bleed.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "A man has died following a three-car collision in Melbourne's inner suburbs, while a pedestrian has died in a separate incident in south-west Victoria.",
+          "text": "Veteran broadcaster Alan Jones is awaiting judgement following a trial spanning 82 days that included testimony from five male complainants alleging indecent assault and sexual touching.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Arsonists are currently on the run following the firebombing of a residential home in south-west Sydney.",
+          "text": "Queensland Rail has launched an investigation after one of its employees, arrested twice alongside members of an outlawed extremist group, was found to have links to a neo-Nazi network.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
         }
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "US stocks surged as a strong rebound in technology shares and renewed optimism around artificial intelligence boosted investor confidence on Wall Street. Nvidia led the market higher, driving a late-year rally.",
-          "source": "FT",
-          "url": "https://www.ft.com"
-        },
-        {
-          "text": "The European Central Bank raised interest rates by a quarter point to 2.75% and revised up its inflation forecasts. The decision came despite a sharp fall in recent energy prices.",
-          "source": "FT",
-          "url": "https://www.ft.com"
-        },
-        {
-          "text": "Copper prices rebounded from a one-year low as a broader rally in technology stocks and tightening spot supply in China prompted bearish traders to take profit. Meanwhile, gold advanced above $3,700 an ounce as the dollar retreated.",
+          "text": "US stocks extended their gains for a third consecutive day as investors cheered positive artificial intelligence updates and brushed off concerns from Micron Technology. Traders also monitored developments in the Treasury market, where bullish bets targeted 10-year yields falling below 4%.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
+        },
+        {
+          "text": "A new collateralized loan obligation blending private credit and broadly syndicated loans was sold to investors in the US market for the first time. This transaction highlights how the ongoing private credit boom continues to reshape domestic debt markets.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
+        },
+        {
+          "text": "Wall Street boutique Perella Weinberg saw its shares plunge after merger talks with Piper Sandler collapsed and key rainmakers prepared to depart for a rival firm. The turbulence highlights ongoing challenges in talent retention across financial advisory firms.",
+          "source": "FT",
+          "url": "https://www.ft.com"
         }
       ]
     }
