@@ -1,22 +1,22 @@
 {
-  "date": "19 December 2026",
-  "generated_at": "2026-12-18T20:00:25.294549+00:00",
+  "date": "20 December 2026",
+  "generated_at": "2026-12-19T20:00:28.819951+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Ukraine launched a strike on a bridge connecting Russia to Crimea, prompting the temporary suspension of train services while the damage is assessed.",
+          "text": "Romania has accused Russia of attacking three cargo ships within its waters, raising concerns across Europe over escalations near NATO territory.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "At least 15 migrants died after their dinghy struck rocks off the coast of an Italian island, with dozens rescued and others still missing.",
+          "text": "Ukraine reported that it has identified a suspect in a Kyiv car bomb attack that resulted in the death of a senior general.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Twelve of Germany's 16 states have backed a commission to assess whether a constitutional ban on the far-right AfD party is feasible.",
+          "text": "Fiji has extended its state of disaster as severe drought conditions driven by El Niño continue to threaten national water supplies.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,19 +26,19 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "A baby in regional Victoria was sent home from hospital without a CT scan after falling from a coffee table, later requiring emergency surgery for a brain bleed.",
+          "text": "A 19th-century murder in central Victoria has finally received graveside justice after a historic cover-up was exposed. The development brings closure to a terrible injustice from the past.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Veteran broadcaster Alan Jones is awaiting judgement following a trial spanning 82 days that included testimony from five male complainants alleging indecent assault and sexual touching.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news"
-        },
-        {
-          "text": "Queensland Rail has launched an investigation after one of its employees, arrested twice alongside members of an outlawed extremist group, was found to have links to a neo-Nazi network.",
+          "text": "Monash IVF patients have expressed fear and anger following a security breach that left them uncertain whether their personal details are circulating on the dark web.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
+        },
+        {
+          "text": "Governments and institutions are working to implement recommendations from a royal commission on antisemitism, though prominent community members warn that safety concerns persist.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news"
         }
       ]
     },
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "US stocks extended their gains for a third consecutive day as investors cheered positive artificial intelligence updates and brushed off concerns from Micron Technology. Traders also monitored developments in the Treasury market, where bullish bets targeted 10-year yields falling below 4%.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
-        },
-        {
-          "text": "A new collateralized loan obligation blending private credit and broadly syndicated loans was sold to investors in the US market for the first time. This transaction highlights how the ongoing private credit boom continues to reshape domestic debt markets.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
-        },
-        {
-          "text": "Wall Street boutique Perella Weinberg saw its shares plunge after merger talks with Piper Sandler collapsed and key rainmakers prepared to depart for a rival firm. The turbulence highlights ongoing challenges in talent retention across financial advisory firms.",
+          "text": "Gabriel Attal has proposed limiting spending on pensions in France, warning that the nation risks becoming a gerontocracy if reforms are not made.",
           "source": "FT",
           "url": "https://www.ft.com"
+        },
+        {
+          "text": "Anglo American has been ordered to shut down its Los Bronces copper mine in Chile for 10 days following a series of water pollution incidents.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
+        },
+        {
+          "text": "A new research-fraud scandal has shaken the economics profession, raising concerns that researchers are frequently misled by relying too heavily on natural experiments.",
+          "source": "The Economist",
+          "url": "https://www.economist.com/finance-and-economics"
         }
       ]
     }
