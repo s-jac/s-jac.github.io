@@ -1,22 +1,22 @@
 {
-  "date": "24 December 2026",
-  "generated_at": "2026-12-23T20:00:32.050010+00:00",
+  "date": "25 December 2026",
+  "generated_at": "2026-12-24T20:00:27.624016+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Russian strikes have killed at least 14 people across Ukraine as attacks on Kyiv cut power to thousands of homes.",
+          "text": "Ukrainian and Russian leaders report that a truce is largely holding, while allies call for an extension. Vladimir Putin dismissed minor violations as having no significant consequence.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Hezbollah supporters have blocked roads and disrupted access to Beirut's airport as demonstrations against the group's disarmament intensify.",
+          "text": "SpaceX stated that it restricted satellite speeds in Ukraine to prevent unauthorized drone warfare. The company claimed Ukraine engaged in extensive unapproved drone activity.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Finland confirmed that an unmanned object, likely an aircraft or missile, was shot down after crossing its eastern border.",
+          "text": "At least 19 people were killed in a suicide bombing at a funeral in Pakistan's Khyber Pakhtunkhwa province. Local media reports indicate the death toll could rise further.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,19 +26,19 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "A major air and sea search is underway for five people, including three children, off Tasmania's east coast after their boat failed to return.",
+          "text": "For members of Sydney's Macanese community who grew up in the territory, Christmas serves as a vital opportunity to share their unique blend of Chinese and Portuguese traditions.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Firefighting crews have been praised for their efforts in saving a home from a fierce bushfire in Victoria, though at least three other homes were destroyed.",
+          "text": "Creditors of the collapsed Victorian energy company Cyanergy, who are owed about $17 million, have referred the matter to the federal police.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Several of Australia's major banks are bolstering their online security over the Christmas period amid an ongoing cyberattack crisis.",
-          "source": "SMH",
-          "url": "https://www.smh.com.au"
+          "text": "As Victoria's bushfire season begins, rural communities have expressed fears of being left without communication due to potential mobile phone outages caused by power blackouts.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news"
         }
       ]
     },
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Wall Street banks forecast that oil prices will fall in 2027 as Middle East exports return, driven by expectations of greater crude supplies despite continuing shortages in refining capacity.",
+          "text": "KPMG global bosses approved a financial bailout for their scandal-hit Australian business to stem a partner exodus following revelations about the misuse of confidential audit information.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "US stocks advanced as shares in Nvidia and other chipmakers steadied following earlier losses, supported by data showing that consumer spending picked up in November.",
+          "text": "Emerging-market stocks and currencies advanced after the United States and China agreed to extend their trade truce by six months, easing concerns over global commerce.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "Chilean mining regulators ordered an Anglo American copper mine to remain shut indefinitely over safety failings, escalating government enforcement on operations.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
+          "text": "Life sciences equipment companies added nearly $270 billion to their valuations as investors placed heavy bets on firms enabling artificial intelligence in drug discovery.",
+          "source": "Marginal Rev",
+          "url": "https://www.marginalrevolution.com"
         }
       ]
     }
