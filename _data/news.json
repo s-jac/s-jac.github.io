@@ -1,22 +1,22 @@
 {
-  "date": "25 December 2026",
-  "generated_at": "2026-12-24T20:00:27.624016+00:00",
+  "date": "26 December 2026",
+  "generated_at": "2026-12-25T20:00:36.967969+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Ukrainian and Russian leaders report that a truce is largely holding, while allies call for an extension. Vladimir Putin dismissed minor violations as having no significant consequence.",
+          "text": "A temporary Christmas truce between Russia and Ukraine largely held despite mutual accusations of minor violations and ongoing tension on the front lines. Meanwhile, Pope Leo dedicated his Christmas blessing to praying for children and victims of conflict in Ukraine, Gaza, and Sudan.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "SpaceX stated that it restricted satellite speeds in Ukraine to prevent unauthorized drone warfare. The company claimed Ukraine engaged in extensive unapproved drone activity.",
+          "text": "China has warned that United States chip legislation could trigger global economic chaos and spark a large-scale trade war. The policy has drawn significant international attention regarding its potential impact on global markets.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "At least 19 people were killed in a suicide bombing at a funeral in Pakistan's Khyber Pakhtunkhwa province. Local media reports indicate the death toll could rise further.",
+          "text": "Severe winter storms across the United States left over 200,000 residents without power on Christmas Day. The northeast was hit hardest, causing widespread travel disruptions with hundreds of flight cancellations and delays.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,19 +26,19 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "For members of Sydney's Macanese community who grew up in the territory, Christmas serves as a vital opportunity to share their unique blend of Chinese and Portuguese traditions.",
+          "text": "Australian technology is being developed to improve the detection of landmines scattered across various countries, offering a safer and more efficient method for clearance operations.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Creditors of the collapsed Victorian energy company Cyanergy, who are owed about $17 million, have referred the matter to the federal police.",
+          "text": "Amid a challenging housing crisis in Australia, some would-be home owners are looking to purchase property overseas in search of more affordable options.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "As Victoria's bushfire season begins, rural communities have expressed fears of being left without communication due to potential mobile phone outages caused by power blackouts.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news"
+          "text": "Prime Minister Anthony Albanese and the Labor government are facing a slump in the polls, though historical trends suggest there may still be time for a political recovery.",
+          "source": "SMH",
+          "url": "https://www.smh.com.au"
         }
       ]
     },
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "KPMG global bosses approved a financial bailout for their scandal-hit Australian business to stem a partner exodus following revelations about the misuse of confidential audit information.",
+          "text": "Wall Street banks predict that gold will recover in 2027 following a savage year-end sell-off, driven by easing US monetary policy and sustained central bank demand.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "Emerging-market stocks and currencies advanced after the United States and China agreed to extend their trade truce by six months, easing concerns over global commerce.",
+          "text": "China's central bank has highlighted potential risks in the domestic bond market and warned it will closely monitor irrational trading after a recent rally pushed yields to record lows.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "Life sciences equipment companies added nearly $270 billion to their valuations as investors placed heavy bets on firms enabling artificial intelligence in drug discovery.",
-          "source": "Marginal Rev",
-          "url": "https://www.marginalrevolution.com"
+          "text": "A crackdown on entertainment spending in China is weighing heavily on consumer spending and creating fresh challenges for the broader economy.",
+          "source": "The Economist",
+          "url": "https://www.economist.com/finance-and-economics"
         }
       ]
     }
