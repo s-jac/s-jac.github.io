@@ -1,22 +1,22 @@
 {
-  "date": "26 December 2026",
-  "generated_at": "2026-12-25T20:00:36.967969+00:00",
+  "date": "27 December 2026",
+  "generated_at": "2026-12-26T20:00:23.182976+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "A temporary Christmas truce between Russia and Ukraine largely held despite mutual accusations of minor violations and ongoing tension on the front lines. Meanwhile, Pope Leo dedicated his Christmas blessing to praying for children and victims of conflict in Ukraine, Gaza, and Sudan.",
+          "text": "Ukrainian President Volodymyr Zelensky has warned of potential massive Russian strikes ahead of any ceasefire following recent attacks in Kyiv, Zaporizhzhia, and Odesa.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "China has warned that United States chip legislation could trigger global economic chaos and spark a large-scale trade war. The policy has drawn significant international attention regarding its potential impact on global markets.",
+          "text": "Finland's defence minister announced that the country is investigating a new suspected airspace violation by Russia, following a recent incident involving a downed missile.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Severe winter storms across the United States left over 200,000 residents without power on Christmas Day. The northeast was hit hardest, causing widespread travel disruptions with hundreds of flight cancellations and delays.",
+          "text": "At least 56 Chadian soldiers were killed in an attack by Boko Haram near the Niger border in the Lake Chad region amid a resurgence of jihadist violence.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,17 +26,17 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "Australian technology is being developed to improve the detection of landmines scattered across various countries, offering a safer and more efficient method for clearance operations.",
+          "text": "The contract for Hobart’s new $1.25 billion stadium has been published online, but more than two-thirds of the 1,453-page document have been blacked out.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Amid a challenging housing crisis in Australia, some would-be home owners are looking to purchase property overseas in search of more affordable options.",
+          "text": "Australia’s largest soft plastics recycler says it could close if the supply of raw material to process does not increase amid a current shortage.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Prime Minister Anthony Albanese and the Labor government are facing a slump in the polls, though historical trends suggest there may still be time for a political recovery.",
+          "text": "An independent school in South Yarra is offering its primary students a hands-on way to gain financial experience with money and savings through a school cafe.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
         }
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Wall Street banks predict that gold will recover in 2027 following a savage year-end sell-off, driven by easing US monetary policy and sustained central bank demand.",
+          "text": "Global real house prices have suffered their longest losing streak since 2008 as higher interest rates and tightened household budgets put pressure on property markets worldwide.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "China's central bank has highlighted potential risks in the domestic bond market and warned it will closely monitor irrational trading after a recent rally pushed yields to record lows.",
+          "text": "Tankers carrying Russian liquefied natural gas are rushing to reach the European Union ahead of New Year's Eve due to an impending ban on seaborne supplies.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "A crackdown on entertainment spending in China is weighing heavily on consumer spending and creating fresh challenges for the broader economy.",
-          "source": "The Economist",
-          "url": "https://www.economist.com/finance-and-economics"
+          "text": "China plans to regulate production capacity in the solar and lithium-battery industries next year to combat disorderly and irrational market competition.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
         }
       ]
     }
