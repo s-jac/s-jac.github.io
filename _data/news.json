@@ -1,22 +1,22 @@
 {
-  "date": "27 December 2026",
-  "generated_at": "2026-12-26T20:00:23.182976+00:00",
+  "date": "28 December 2026",
+  "generated_at": "2026-12-27T20:00:24.285581+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Ukrainian President Volodymyr Zelensky has warned of potential massive Russian strikes ahead of any ceasefire following recent attacks in Kyiv, Zaporizhzhia, and Odesa.",
+          "text": "A funeral was held for a Hezbollah commander who was killed in a recent Israeli strike, marking a significant escalation in the region. Meanwhile, protests in Tel Aviv turned violent as demonstrators clashed with Israeli police.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Finland's defence minister announced that the country is investigating a new suspected airspace violation by Russia, following a recent incident involving a downed missile.",
+          "text": "Officials reported that two women were killed in Riyadh by intercepted Houthi missile debris, marking the first fatalities in the Saudi capital from the conflict since October.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "At least 56 Chadian soldiers were killed in an attack by Boko Haram near the Niger border in the Lake Chad region amid a resurgence of jihadist violence.",
+          "text": "An El Niño-linked heatwave in Bolivia has resulted in 13 deaths as temperatures reached 40C, prompting deep sorrow from national leadership.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,19 +26,19 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "The contract for Hobart’s new $1.25 billion stadium has been published online, but more than two-thirds of the 1,453-page document have been blacked out.",
+          "text": "Beehives across Canberra have been ravaged by the Varroa mite, with experts warning that bee populations in the ACT will continue to decline over the next year or two.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Australia’s largest soft plastics recycler says it could close if the supply of raw material to process does not increase amid a current shortage.",
+          "text": "A popular youth hub in Sydney's inner west that provides food, support, and a safe space for young people is under threat of closure due to insecure funding.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "An independent school in South Yarra is offering its primary students a hands-on way to gain financial experience with money and savings through a school cafe.",
-          "source": "SMH",
-          "url": "https://www.smh.com.au"
+          "text": "Australian medical scrubs are now featuring images and symbols to help patients with communication difficulties easily point to their symptoms and feelings.",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news"
         }
       ]
     },
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Global real house prices have suffered their longest losing streak since 2008 as higher interest rates and tightened household budgets put pressure on property markets worldwide.",
+          "text": "The cost of credit default insuring AI debt has surged to record levels as risk perceptions shift across global financial markets.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "Tankers carrying Russian liquefied natural gas are rushing to reach the European Union ahead of New Year's Eve due to an impending ban on seaborne supplies.",
+          "text": "Botswana is actively seeking to increase its equity stake in De Beers amid structural shifts and rising competition from lab-grown diamonds.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "China plans to regulate production capacity in the solar and lithium-battery industries next year to combat disorderly and irrational market competition.",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/markets"
+          "text": "Rising defaults are threatening private credit markets after a challenging year, prompting analysts to watch closely for future economic impacts.",
+          "source": "The Economist",
+          "url": "https://www.economist.com/finance-and-economics"
         }
       ]
     }
