@@ -1,22 +1,22 @@
 {
-  "date": "28 December 2026",
-  "generated_at": "2026-12-27T20:00:24.285581+00:00",
+  "date": "29 December 2026",
+  "generated_at": "2026-12-28T20:00:22.850318+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "A funeral was held for a Hezbollah commander who was killed in a recent Israeli strike, marking a significant escalation in the region. Meanwhile, protests in Tel Aviv turned violent as demonstrators clashed with Israeli police.",
+          "text": "Ousted former Prime Minister Sheikh Hasina has stated her intention to return to Bangladesh from exile despite facing a death sentence.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Officials reported that two women were killed in Riyadh by intercepted Houthi missile debris, marking the first fatalities in the Saudi capital from the conflict since October.",
+          "text": "Ukraine successfully struck targets in Russia using its newly operational home-made ballistic and cruise missiles, according to President Volodymyr Zelensky.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "An El Niño-linked heatwave in Bolivia has resulted in 13 deaths as temperatures reached 40C, prompting deep sorrow from national leadership.",
+          "text": "Authorities in Cameroon detained concert organisers after a stampede at a Tiakola concert at a military stadium left 21 people dead due to severe overcrowding.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,19 +26,19 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "Beehives across Canberra have been ravaged by the Varroa mite, with experts warning that bee populations in the ACT will continue to decline over the next year or two.",
+          "text": "From 2027, the Gumbaynggirr language will become the dominant language spoken in kindergarten classes at a new Indigenous school in New South Wales. This initiative aims to preserve and revive the lost Indigenous language through immersive education.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "A popular youth hub in Sydney's inner west that provides food, support, and a safe space for young people is under threat of closure due to insecure funding.",
+          "text": "Police have charged a man with domestic violence-related murder after an elderly man's remains were discovered inside a chest freezer at a home in the New South Wales Snowy Mountains. The discovery was made following concerns raised regarding the victim's welfare.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Australian medical scrubs are now featuring images and symbols to help patients with communication difficulties easily point to their symptoms and feelings.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news"
+          "text": "A man and a primary school-aged girl tragically died after being struck by a jetski near Altona Pier in Melbourne. Emergency services responded to the incident following reports of the collision.",
+          "source": "SMH",
+          "url": "https://www.smh.com.au"
         }
       ]
     },
@@ -46,17 +46,17 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "The cost of credit default insuring AI debt has surged to record levels as risk perceptions shift across global financial markets.",
+          "text": "China has scaled back its infrastructure spending splurge as the world's second-largest economy increasingly relies on exports for growth. Meanwhile, President Trump stated he will not sign a China export controls bill, though it will still become law despite his reservations.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "Botswana is actively seeking to increase its equity stake in De Beers amid structural shifts and rising competition from lab-grown diamonds.",
+          "text": "US natural gas futures suffered their largest one-day decline in nearly a year, plunging by up to 15% due to forecasts of substantially warmer weather. Concurrently, US stocks and gold prices slipped following geopolitical developments and trade tension concerns.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "Rising defaults are threatening private credit markets after a challenging year, prompting analysts to watch closely for future economic impacts.",
+          "text": "Rising defaults pose a potential threat to private credit markets following a turbulent period for the industry. In Europe, banking sector consolidation continues to progress, though primarily on a country-by-country basis rather than a continental scale.",
           "source": "The Economist",
           "url": "https://www.economist.com/finance-and-economics"
         }
