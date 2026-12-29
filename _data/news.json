@@ -1,22 +1,22 @@
 {
-  "date": "29 December 2026",
-  "generated_at": "2026-12-28T20:00:22.850318+00:00",
+  "date": "30 December 2026",
+  "generated_at": "2026-12-29T20:00:29.584933+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Ousted former Prime Minister Sheikh Hasina has stated her intention to return to Bangladesh from exile despite facing a death sentence.",
+          "text": "Democrats in the US are pushing a war powers measure following military strikes on Cuba, threatening to curb military funding.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Ukraine successfully struck targets in Russia using its newly operational home-made ballistic and cruise missiles, according to President Volodymyr Zelensky.",
+          "text": "Serbia's student-led movement has declared victory in the presidential election after securing a vast majority of the vote.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Authorities in Cameroon detained concert organisers after a stampede at a Tiakola concert at a military stadium left 21 people dead due to severe overcrowding.",
+          "text": "A Ukrainian pilot was among four people killed following a plane crash near a Nigerian airport on Monday.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,17 +26,17 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "From 2027, the Gumbaynggirr language will become the dominant language spoken in kindergarten classes at a new Indigenous school in New South Wales. This initiative aims to preserve and revive the lost Indigenous language through immersive education.",
+          "text": "A wildlife hospital in Australia is treating up to 300 animals a day, placing significant pressure on frontline workers as the demand for care surges.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "Police have charged a man with domestic violence-related murder after an elderly man's remains were discovered inside a chest freezer at a home in the New South Wales Snowy Mountains. The discovery was made following concerns raised regarding the victim's welfare.",
+          "text": "A woman was killed at a Cranbourne home after being struck by a utility vehicle that was being used to tow a caravan.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "A man and a primary school-aged girl tragically died after being struck by a jetski near Altona Pier in Melbourne. Emergency services responded to the incident following reports of the collision.",
+          "text": "A multimillion-dollar coastal engineering operation is underway to save a famous Australian beach from severe erosion.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
         }
@@ -46,19 +46,19 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "China has scaled back its infrastructure spending splurge as the world's second-largest economy increasingly relies on exports for growth. Meanwhile, President Trump stated he will not sign a China export controls bill, though it will still become law despite his reservations.",
+          "text": "Wall Street investment banks reported a 55% surge in listing revenues to $3.7bn, successfully shrugging off weak IPO trading conditions. Meanwhile, major indices like the S&P 500 formed a 'Death Cross' signal amid market drops.",
           "source": "FT",
           "url": "https://www.ft.com"
         },
         {
-          "text": "US natural gas futures suffered their largest one-day decline in nearly a year, plunging by up to 15% due to forecasts of substantially warmer weather. Concurrently, US stocks and gold prices slipped following geopolitical developments and trade tension concerns.",
+          "text": "US Treasuries and gold prices declined as investors worried that recent military strikes on Cuba could fuel inflation and worsen the national fiscal outlook. Bond yields rose accordingly across major markets.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "Rising defaults pose a potential threat to private credit markets following a turbulent period for the industry. In Europe, banking sector consolidation continues to progress, though primarily on a country-by-country basis rather than a continental scale.",
-          "source": "The Economist",
-          "url": "https://www.economist.com/finance-and-economics"
+          "text": "A New York federal judge temporarily blocked trading of single-stock perpetual futures on platforms including Kalshi, Coinbase, and Bitnomial. The ruling halts the controversial financial products while legal challenges proceed.",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/markets"
         }
       ]
     }
