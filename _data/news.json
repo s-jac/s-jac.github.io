@@ -1,22 +1,22 @@
 {
-  "date": "30 December 2026",
-  "generated_at": "2026-12-29T20:00:29.584933+00:00",
+  "date": "31 December 2026",
+  "generated_at": "2026-12-30T20:00:29.779376+00:00",
   "sections": [
     {
       "heading": "World",
       "bullets": [
         {
-          "text": "Democrats in the US are pushing a war powers measure following military strikes on Cuba, threatening to curb military funding.",
+          "text": "Cuban President Miguel Díaz-Canel stated that his country will remain defiant following a recent United States military attack against a shipyard in Havana.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "Serbia's student-led movement has declared victory in the presidential election after securing a vast majority of the vote.",
+          "text": "Russia and Ukraine exchanged deadly military strikes while simultaneously preparing for a large-scale prisoner swap ahead of a proposed new year ceasefire.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         },
         {
-          "text": "A Ukrainian pilot was among four people killed following a plane crash near a Nigerian airport on Monday.",
+          "text": "A Catholic bishop reported that more than 30 Christians were beheaded in Mozambique, prompting widespread international condemnation of the violence.",
           "source": "BBC World",
           "url": "https://www.bbc.com/news/world"
         }
@@ -26,17 +26,17 @@
       "heading": "Australia",
       "bullets": [
         {
-          "text": "A wildlife hospital in Australia is treating up to 300 animals a day, placing significant pressure on frontline workers as the demand for care surges.",
+          "text": "Cities and towns across Australia are finalising preparations to bring in the new year with celebrations nationwide.",
+          "source": "SMH",
+          "url": "https://www.smh.com.au"
+        },
+        {
+          "text": "A world-exclusive exhibition featuring puppets from The Jim Henson Company, including creations from Sesame Street and The Dark Crystal, is currently on display in Brisbane.",
           "source": "ABC News",
           "url": "https://www.abc.net.au/news"
         },
         {
-          "text": "A woman was killed at a Cranbourne home after being struck by a utility vehicle that was being used to tow a caravan.",
-          "source": "ABC News",
-          "url": "https://www.abc.net.au/news"
-        },
-        {
-          "text": "A multimillion-dollar coastal engineering operation is underway to save a famous Australian beach from severe erosion.",
+          "text": "Documents obtained under freedom of information laws have revealed details regarding a multimillion-dollar deal between OpenAI and top universities in Sydney.",
           "source": "SMH",
           "url": "https://www.smh.com.au"
         }
@@ -46,17 +46,17 @@
       "heading": "Economics",
       "bullets": [
         {
-          "text": "Wall Street investment banks reported a 55% surge in listing revenues to $3.7bn, successfully shrugging off weak IPO trading conditions. Meanwhile, major indices like the S&P 500 formed a 'Death Cross' signal amid market drops.",
-          "source": "FT",
-          "url": "https://www.ft.com"
-        },
-        {
-          "text": "US Treasuries and gold prices declined as investors worried that recent military strikes on Cuba could fuel inflation and worsen the national fiscal outlook. Bond yields rose accordingly across major markets.",
+          "text": "US stocks fell on Wednesday, driven lower by sliding technology shares and minutes from the Federal Reserve showing broad support for future interest rate increases in 2027.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         },
         {
-          "text": "A New York federal judge temporarily blocked trading of single-stock perpetual futures on platforms including Kalshi, Coinbase, and Bitnomial. The ruling halts the controversial financial products while legal challenges proceed.",
+          "text": "Five major tech giants including Amazon, Alphabet, Meta, Microsoft, and Oracle are on track to spend a combined $1.2 trillion next year as artificial intelligence continues to dominate Wall Street capital expenditure.",
+          "source": "FT",
+          "url": "https://www.ft.com"
+        },
+        {
+          "text": "Aluminum prices fell to an 18-month low as rising global supplies helped ease a historic market shortage that had recently impacted the London Metal Exchange.",
           "source": "Bloomberg",
           "url": "https://www.bloomberg.com/markets"
         }
